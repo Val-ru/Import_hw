@@ -1,6 +1,5 @@
-import salary
-import people
-from datetime import datetime, date, time
+from Salary import salary
+from People import people
 
 if __name__ == '__main__':
     salary.calculate_salary()
